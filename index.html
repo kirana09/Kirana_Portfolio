@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirana P - Portfolio</title>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <span class="logo-text">Kirana P</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <p class="hero-greeting">👋 Hello, I'm</p>
+            <h1 class="hero-title">
+                <span class="title-main">Kirana P</span>
+            </h1>
+            <p class="hero-subtitle">A passionate <span class="typed-text"></span><span class="cursor">&nbsp;</span></p>
+            <p class="hero-description">
+                I'm learning web development and building creative projects. 
+                Welcome to my portfolio!
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Hire Me</a>
+                <a href="#projects" class="btn btn-secondary">View Work</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <div class="floating-box">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="floating-box box-2">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <div class="floating-box box-3">
+                    <i class="fas fa-rocket"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Animated Wave -->
+    <div class="wave wave1"></div>
+    <div class="wave wave2"></div>
+    <div class="wave wave3"></div>
+</section>
+
+<!-- About Section - Updated paths -->
+<section id="about" class="about">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <div class="image-card">
+                    <!-- Path to image in images folder -->
+                    <img src="images/photo.jpeg" alt="Kirana P" class="profile-image">
+                </div>
+            </div>
+            <div class="about-text">
+                <h3>Who am I?</h3>
+                <p>
+                    I'm a beginner web developer who loves creating beautiful websites. 
+                    I started my coding journey in 2024 and have been learning HTML, CSS, 
+                    and JavaScript. I enjoy turning ideas into reality through code.
+                </p>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>BE Computer Science Student</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Bangalore, India</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-code"></i>
+                        <span>6+ Projects</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-heart"></i>
+                        <span>Learning Daily</span>
+                    </div>
+                </div>
+                <!-- Path to resume in files folder with download attribute -->
+                <a href="files/Modern Resume (1).pdf" class="btn btn-outline" download>Download Resume</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills">
+    <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+            <!-- Skill 1 -->
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-html5"></i>
+                </div>
+                <h3>HTML5</h3>
+            </div>
+            
+            <!-- Skill 2 -->
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-css3-alt"></i>
+                </div>
+                <h3>CSS3</h3>
+            </div>
+            
+            <!-- Skill 3 -->
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-js"></i>
+                </div>
+                <h3>JavaScript</h3>
+            </div>
+            
+            <!-- Skill 4 -->
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-python"></i>
+                </div>
+                <h3>Python</h3>
+            </div>
+            
+            <!-- Skill 5 -->
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-git-alt"></i>
+                </div>
+                <h3>Git</h3>
+            </div>
+
+            <!-- Skill 6 -->
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-react"></i>
+                </div>
+                <h3>React</h3>
+            </div>
+
+            <!-- Skill 7 -->
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-node-js"></i>
+                </div>
+                <h3>Node.js</h3>
+            </div>
+
+            <!-- Skill 8 -->
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3>MongoDB</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+    <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            <!-- Project 1 - UI/UX Health Monitoring App -->
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <div class="project-content">
+                    <h3>UI/UX design for health monitoring App</h3>
+                    <p>A Mini UI/UX Project. Wearable systems are mobile electronic devices embedded unobtrusively, designed for health monitoring of elderly and sick individuals. They support independent living by improving quality of life and reducing health-related risks.</p>
+                    <div class="project-tags">
+                        <span>Figma</span>
+                        <span>UI/UX</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 2 - AI Therapist -->
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="project-content">
+                    <h3>AI Therapist</h3>
+                    <p>AI-powered therapy assistant that provides emotional support and mental health resources.</p>
+                    <div class="project-tags">
+                        <span>API</span>
+                        <span>JavaScript</span>
+                        <span>CSS</span>
+                        <span>HTML</span>
+                        <span>AI</span>
+                        <span>Chatbot</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 3 - Todo List -->
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Todo List</h3>
+                    <p>A clean todo app to manage tasks. Add, complete, and delete tasks. Saves data in local storage.</p>
+                    <div class="project-tags">
+                        <span>JavaScript</span>
+                        <span>LocalStorage</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 - Web Paint Application -->
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Web Paint Application</h3>
+                    <p>A browser-based MS Paint clone with drawing tools, shapes, and save functionality.</p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>Canvas</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 - Personal Portfolio Website -->
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A modern responsive portfolio website with animations and professional UI design. This very website you're viewing!</p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6 - Jewelry E-Commerce Website -->
+            <div class="project-card">
+                <div class="project-img">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <div class="project-content">
+                    <h3>Jewelry E-Commerce Website</h3>
+                    <p>A full stack jewelry shopping website with product browsing, cart, and secure login system.</p>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>NodeJS</span>
+                        <span>MongoDB</span>
+                        <span>Express</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section - With Copy to Clipboard -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <!-- Email Card - Copy to Clipboard -->
+                <div class="contact-card clickable" id="copy-email">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>kp561692@gmail.com</p>
+                    <span class="copy-tooltip">Click to copy</span>
+                </div>
+                
+                <!-- Phone Card - Copy to Clipboard -->
+                <div class="contact-card clickable" id="copy-phone">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Phone</h3>
+                    <p>+91 9xxxxxx188</p>
+                    <span class="copy-tooltip">Click to copy</span>
+                </div>
+                
+                <!-- Location Card (not clickable) -->
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Location</h3>
+                    <p>Bangalore, India</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Footer - Fixed Links (No inline JavaScript) -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <p>&copy; 2026 Kirana P. All rights reserved.</p>
+            <div class="social-links">
+                <!-- GitHub -->
+                <a href="https://github.com/kirana09" target="_blank" rel="noopener noreferrer" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/kirana-p-75a4072a2" target="_blank" rel="noopener noreferrer" class="social-link">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <!-- Email (opens mail client) -->
+                <a href="mailto:kp561692@gmail.com" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
